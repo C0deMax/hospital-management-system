@@ -1,0 +1,47 @@
+{
+    "patients": [
+        {
+            "patient_id": "769b77e8-6075-4378-aecf-28c3f2bbeff2",
+            "name": "Rishabh Yadav ",
+            "age": "18",
+            "gender": "Male",
+            "contact": "9817564838"
+        },
+        {
+            "patient_id": "e2320faf-870e-4107-be4a-00ae3d7d668f",
+            "name": "Rishabh Yadav ",
+            "age": "18",
+            "gender": "Male",
+            "contact": "9817564838"
+        },
+        {
+            "patient_id": "409579d0-9f41-443e-b18d-cb8ef46602d8",
+            "name": "Rishabh Yadav ",
+            "age": "19",
+            "gender": "Male",
+            "contact": "9817564838"
+        }
+    ],
+    "doctors": [
+        {
+            "doctor_id": "2218606e-9bc2-44f2-806f-3159e23f17eb",
+            "name": "Dr. Smith",
+            "specialty": "Cardiology"
+        },
+        {
+            "doctor_id": "2cd7ca0c-c09b-4918-aab4-b50ec718271b",
+            "name": "Dr. Jones",
+            "specialty": "Neurology"
+        }
+    ],
+    "appointments": [
+        {
+            "appointment_id": "d75727d8-17fe-4c93-b4c3-39a038609939",
+            "patient_id": "e2320faf-870e-4107-be4a-00ae3d7d668f",
+            "doctor_id": "2cd7ca0c-c09b-4918-aab4-b50ec718271b",
+            "date": "8989898908",
+            "time": "7u87",
+            "reason": "g"
+        }
+    ]
+}
